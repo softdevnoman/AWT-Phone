@@ -1,6 +1,6 @@
 # AWT Phone — AI-Powered Cloud Telephony SaaS
 
-**AWT Phone** is a multi-tenant cloud telephony platform built to replace legacy PBX systems with modern web and mobile communications. It combines browser-based calling, video meetings, SMS, team chat, smart IVR routing, metered billing, and AI-powered call handling in one business communication system.
+**AWT Phone** is a multi-tenant cloud telephony platform built to replace legacy PBX systems with modern web and mobile communications. It combines browser-based calling, video meetings, branded calling, SMS, team chat, smart IVR routing, metered billing, and AI-powered call handling in one business communication system.
 
 ## 🤖 AI Receptionist
 
@@ -26,6 +26,7 @@ Calls can be converted into searchable text through **automated AI transcription
 - **AI call transcription** for searchable conversation records
 - **Browser WebRTC calling** without requiring a traditional desk phone
 - **Video meetings** for face-to-face team and customer conversations
+- **Branded calling** so customers can recognize the business when receiving calls
 - **Two-way SMS** for customer communication
 - **Team chat** for internal collaboration
 - **Smart IVR routing** for directing callers to the correct department
